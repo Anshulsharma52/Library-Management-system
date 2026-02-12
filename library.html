@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <h2>Library Management System</h2>
+
+    <!-- Add Book Form -->
+    <input type="text" id="bookName" placeholder="Book Name">
+    <input type="text" id="authorName" placeholder="Author">
+    <select id="category">
+        <option>Fiction</option>
+        <option>Science</option>
+        <option>History</option>
+    </select>
+    <button id="addBtn">Add Book</button>
+
+    <br><br>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="Search books...">
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Book</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
